@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.session
+*.session.bak
+*.session.journal
+.env
+
+# OS
+.DS_Store
+Thumbs.db
