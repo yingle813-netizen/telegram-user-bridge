@@ -27,3 +27,7 @@ scripts/                 — Login, bridge, send, check utilities
 ```
 scp -r plugins/ scripts/ root@server:~/.hermes/
 ```
+
+## X/Twitter companion
+
+When a Telegram workflow also needs X/Twitter research, account reading, or explicitly enabled posting, pair this bridge with [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet). Keep Telegram identity and delivery in this bridge, then use Hermes Tweet for the X/Twitter context.
